@@ -1,0 +1,536 @@
+:root {
+  --color-amarillo: #f4c400;
+  --color-amarillo-hover: #ddb100;
+  --color-azul:#012858;
+  --color-azul-oscuro: #001f4d;
+  --color-azul-claro: #eaf3ff;
+  --color-azul-claro-2: #dfeefe;
+  --color-texto: #1f2937;
+  --color-suave: #6b7280;
+  --color-fondo: #eaf3ff;
+  --color-gris-suave: #f2f4f7;
+  --color-gris-medio: #e5e7eb;
+  --color-blanco: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+}
+
+.navbar-sintel {
+  background-color: var(--color-azul);
+  border-bottom: 4px solid var(--color-amarillo);
+  min-height: 64px;
+}
+
+.logo-navbar img {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+}
+
+.navbar-sintel .nav-link {
+  color: var(--color-blanco);
+  font-size: 0.95rem;
+  padding: 21px 14px;
+  position: relative;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar-sintel .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 0;
+  height: 4px;
+  background-color: transparent;
+  transition: background-color 0.2s ease;
+}
+
+.navbar-sintel .nav-link:hover {
+  background-color: var(--color-azul-oscuro);
+  color: var(--color-amarillo);
+}
+
+.navbar-sintel .nav-link:hover::after {
+  background-color: var(--color-amarillo);
+}
+
+.navbar-sintel .nav-link.active::after {
+  background-color: transparent;
+}
+
+.navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.hero-shell {
+  padding-top: 100px;
+  padding-bottom: 40px;
+  background-color: var(--color-azul-claro);
+}
+
+.hero-principal {
+  min-height: 520px;
+  background:
+    linear-gradient(rgba(0, 47, 108, 0.18), rgba(0, 47, 108, 0.18)),
+    url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 0 36px 36px 0;
+}
+
+.hero-contenido {
+  position: absolute;
+  left: 8%;
+  bottom: 10%;
+  max-width: 430px;
+  padding: 34px;
+  background-color: rgba(0, 31, 77, 0.88);
+  color: var(--color-blanco);
+  border-radius: 0 28px 28px 0;
+}
+
+.hero-contenido h1 {
+  font-size: clamp(2.5rem, 6vw, 4.8rem);
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 18px;
+}
+
+.hero-contenido p {
+  font-size: 1.05rem;
+  margin-bottom: 0;
+}
+
+.etiqueta {
+  color: var(--color-amarillo);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.btn-sintel {
+  background-color: var(--color-amarillo);
+  color: #111111;
+  border: none;
+  font-weight: 700;
+  padding: 12px 24px;
+  border-radius: 6px;
+}
+
+.btn-sintel:hover {
+  background-color: var(--color-amarillo-hover);
+  color: #111111;
+}
+
+.noticia-destacada {
+  height: 100%;
+  min-height: 520px;
+  background-color: var(--color-gris-suave);
+  display: flex;
+  flex-direction: column;
+  border-radius: 36px 0 0 36px;
+  overflow: hidden;
+}
+
+.noticia-destacada h2 {
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: var(--color-azul);
+}
+
+.noticia-destacada p {
+  color: var(--color-suave);
+}
+
+.imagen-card {
+  height: 190px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 36px 0 0 0;
+}
+
+.imagen-restaurant {
+  background-image: url("https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80");
+}
+
+.link-card {
+  color: var(--color-azul);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.link-card:hover {
+  color: var(--color-amarillo-hover);
+}
+
+.bloque-intro {
+  padding: 55px 0;
+  background-color: var(--color-azul-claro-2);
+}
+
+.dato-intro {
+  padding: 30px;
+  height: 100%;
+  border-left: 5px solid var(--color-amarillo);
+  background-color: var(--color-gris-suave);
+  text-align: left;
+  border-radius: 0 24px 24px 0;
+}
+
+.dato-intro h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--color-azul);
+}
+
+.dato-intro p {
+  color: var(--color-suave);
+  margin-bottom: 0;
+}
+
+.seccion {
+  padding: 90px 0;
+  background-color: var(--color-azul-claro);
+}
+
+.encabezado-seccion {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.subtitulo {
+  color: var(--color-azul);
+  text-transform: uppercase;
+  letter-spacing: 1.3px;
+  font-weight: 800;
+  font-size: 0.82rem;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-weight: 800;
+  color: var(--color-azul);
+}
+
+.texto-suave,
+.encabezado-seccion p {
+  color: var(--color-suave);
+  font-size: 1.05rem;
+}
+
+.card-servicio {
+  height: 100%;
+  background-color: var(--color-gris-suave);
+  overflow: hidden;
+  border-radius: 28px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-servicio:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 35px rgba(0, 47, 108, 0.16);
+}
+
+.card-servicio h3 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: var(--color-azul);
+}
+
+.card-servicio p {
+  color: var(--color-suave);
+  margin-bottom: 0;
+}
+
+.imagen-servicio {
+  height: 175px;
+  background-size: cover;
+  background-position: center;
+}
+
+.card-servicio:nth-child(odd) .imagen-servicio {
+  border-radius: 28px 0 28px 0;
+}
+
+.card-servicio:nth-child(even) .imagen-servicio {
+  border-radius: 0 28px 0 28px;
+}
+
+.servicio-combustible {
+  background-image: url("https://images.unsplash.com/photo-1545558014-8692077e9b5c?auto=format&fit=crop&w=1200&q=80");
+}
+
+.servicio-restaurant {
+  background-image: url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80");
+}
+
+.servicio-minimercado {
+  background-image: url("https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=1200&q=80");
+}
+
+.servicio-gomeria {
+  background-image: url("https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1200&q=80");
+}
+
+.servicio-lavadero {
+  background-image: url("https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=1200&q=80");
+}
+
+.servicio-gas {
+  background-image: url("https://images.unsplash.com/photo-1567427018141-0584cfcbf1b8?auto=format&fit=crop&w=1200&q=80");
+}
+
+.seccion-destacada {
+  background-color: var(--color-azul-claro-2);
+}
+
+.imagen-grande {
+  min-height: 420px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 42px 0 42px 0;
+  overflow: hidden;
+}
+
+.imagen-restaurant-grande {
+  background-image: url("https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1400&q=80");
+}
+
+.panel-lavadero {
+  background-color: var(--color-azul);
+  color: var(--color-blanco);
+  padding: 36px;
+  border-radius: 0 36px 36px 0;
+}
+
+.panel-lavadero h3 {
+  font-weight: 800;
+  margin-bottom: 26px;
+}
+
+.paso {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.paso span {
+  min-width: 36px;
+  height: 36px;
+  background-color: var(--color-amarillo);
+  color: #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  border-radius: 8px;
+}
+
+.paso p {
+  margin: 5px 0 0;
+  color: #eeeeee;
+}
+
+.seccion-promos {
+  background-color: var(--color-azul-claro-2);
+}
+
+.promo-card {
+  height: 100%;
+  padding: 32px;
+  background-color: var(--color-gris-suave);
+  border-top: 6px solid var(--color-amarillo);
+  border-radius: 0 28px 28px 28px;
+}
+
+.promo-card h3 {
+  font-weight: 800;
+  margin-bottom: 14px;
+  color: var(--color-azul);
+}
+
+.promo-card p {
+  color: var(--color-suave);
+}
+
+.promo-card a,
+.link-boton {
+  color: var(--color-azul);
+  font-weight: 700;
+  text-decoration: none;
+  border: none;
+  background: none;
+  padding: 0;
+}
+
+.promo-card a:hover,
+.link-boton:hover {
+  color: var(--color-amarillo-hover);
+}
+
+.mapa-demo {
+  min-height: 340px;
+  background-color: var(--color-gris-medio);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-azul);
+  font-weight: 800;
+  border-radius: 36px 0 36px 0;
+}
+
+.contacto {
+  background-color: var(--color-azul-claro);
+}
+
+.footer-sintel {
+  background-color: var(--color-azul-oscuro);
+  color: var(--color-blanco);
+  padding: 26px 0;
+}
+
+.modal-sintel {
+  border: none;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.modal-header {
+  background-color: var(--color-azul);
+  color: var(--color-blanco);
+}
+
+.modal-header .btn-close {
+  filter: invert(1);
+}
+
+.nav-tabs .nav-link {
+  color: var(--color-texto);
+  font-weight: 700;
+}
+
+.nav-tabs .nav-link.active {
+  color: var(--color-azul);
+  border-color: #dee2e6 #dee2e6 var(--color-blanco);
+}
+
+.mensaje-formulario {
+  min-height: 24px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.mensaje-error {
+  color: #c62828;
+}
+
+.mensaje-ok {
+  color: #1b7f3a;
+}
+
+@media (max-width: 991px) {
+  .navbar-sintel .nav-link {
+    padding: 12px 0;
+  }
+
+  .navbar-sintel .nav-link::after {
+    left: 0;
+    right: auto;
+    width: 80px;
+  }
+
+  .hero-shell {
+    padding-top: 86px;
+  }
+
+  .hero-principal {
+    min-height: 560px;
+    border-radius: 0 0 32px 32px;
+  }
+
+  .hero-contenido {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    max-width: none;
+    border-radius: 0 0 32px 32px;
+  }
+
+  .noticia-destacada {
+    min-height: auto;
+    border-radius: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .seccion {
+    padding: 65px 0;
+  }
+
+  .hero-contenido {
+    padding: 28px;
+  }
+
+  .hero-contenido h1 {
+    font-size: 2.7rem;
+  }
+
+  .imagen-grande {
+    min-height: 300px;
+    border-radius: 32px 0 32px 0;
+  }
+
+  .panel-lavadero {
+    padding: 28px;
+    border-radius: 0 28px 28px 0;
+  }
+
+  .card-servicio {
+    border-radius: 24px;
+  }
+
+  .promo-card {
+    border-radius: 0 24px 24px 24px;
+  }
+}
+
+
+/* EWFECTO MONEDA PARA LOGO */
+.logo-moneda {
+  animation: efectoMonedaLogo 5s ease-in-out infinite;
+  transform-style: preserve-3d;
+  backface-visibility: visible;
+}
+
+@keyframes efectoMonedaLogo {
+  0% {
+    transform: rotateY(0deg);
+  }
+
+  85% {
+    transform: rotateY(0deg);
+  }
+
+  100% {
+    transform: rotateY(360deg);
+  }
+}

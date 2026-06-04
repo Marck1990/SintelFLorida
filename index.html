@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sintel Florida</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark navbar-sintel fixed-top">
+    <div class="container">
+      <a class="navbar-brand logo-navbar" href="#">
+       <img class="logo-moneda" src="img/logo.png" alt="Logo ANCAP">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#restaurant">Restaurant</a></li>
+          <li class="nav-item"><a class="nav-link" href="#lavadero">Lavadero</a></li>
+          <li class="nav-item"><a class="nav-link" href="#promociones">Promociones</a></li>
+          <li class="nav-item"><a class="nav-link" href="#ubicacion">Ubicación</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="inicio" class="hero-shell">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-lg-8">
+          <article class="hero-principal">
+            <div class="hero-contenido">
+              <p class="etiqueta">Ruta 5 y Ruta 56 · Florida</p>
+              <h1>Sintel Florida</h1>
+              <p>
+                Tu parada completa en Ruta 5: combustible, restaurant, minimercado,
+                gomería, lavadero y gas en un solo lugar.
+              </p>
+
+              <div class="d-flex flex-column flex-sm-row gap-3 mt-4">
+                <a href="#ubicacion" class="btn btn-sintel">Cómo llegar</a>
+                <button class="btn btn-outline-light btn-abrir-reserva">Reservar lavado</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-lg-4">
+          <article class="noticia-destacada">
+            <div class="imagen-card imagen-restaurant"></div>
+            <div class="p-4">
+              <h2>Restaurant Sintel</h2>
+              <p>
+                Un espacio cómodo para hacer una pausa, almorzar o cenar durante el viaje.
+              </p>
+              <a href="#restaurant" class="link-card">Conocer más</a>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="bloque-intro">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <div class="col-md-4">
+            <div class="dato-intro">
+              <h3>Para seguir viaje</h3>
+              <p>Cargá combustible, comprá lo necesario y retomá la ruta sin demoras.</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="dato-intro">
+              <h3>Para resolver rápido</h3>
+              <p>Gomería, lavadero, gas y minimercado en una ubicación estratégica.</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="dato-intro">
+              <h3>Para hacer una pausa</h3>
+              <p>Restaurant y servicios pensados para viajeros, familias y trabajadores.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="seccion">
+      <div class="container">
+        <div class="encabezado-seccion text-center">
+          <p class="subtitulo">Servicios</p>
+          <h2>Todo en una sola parada</h2>
+          <p>
+            Sintel Florida reúne servicios clave para quienes pasan por Ruta 5
+            o necesitan resolver en Florida.
+          </p>
+        </div>
+
+        <div class="row g-4 mt-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="card-servicio">
+              <div class="imagen-servicio servicio-combustible"></div>
+              <div class="p-4">
+                <h3>Estación de servicio</h3>
+                <p>Combustible y atención rápida para seguir viaje con tranquilidad.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="card-servicio">
+              <div class="imagen-servicio servicio-restaurant"></div>
+              <div class="p-4">
+                <h3>Restaurant</h3>
+                <p>Un espacio cómodo para almorzar, cenar o hacer una pausa.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="card-servicio">
+              <div class="imagen-servicio servicio-minimercado"></div>
+              <div class="p-4">
+                <h3>Minimercado</h3>
+                <p>Bebidas, snacks, artículos esenciales y productos para el camino.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="card-servicio">
+              <div class="imagen-servicio servicio-gomeria"></div>
+              <div class="p-4">
+                <h3>Gomería</h3>
+                <p>Asistencia para neumáticos y soluciones rápidas para vehículos.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="card-servicio">
+              <div class="imagen-servicio servicio-lavadero"></div>
+              <div class="p-4">
+                <h3>Lavadero</h3>
+                <p>Reservá tu lavado y organizá mejor tu tiempo.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="card-servicio">
+              <div class="imagen-servicio servicio-gas"></div>
+              <div class="p-4">
+                <h3>Gas</h3>
+                <p>Servicio práctico para quienes necesitan comprar o recargar gas.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="restaurant" class="seccion seccion-destacada">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div class="imagen-grande imagen-restaurant-grande"></div>
+          </div>
+
+          <div class="col-lg-6">
+            <p class="subtitulo">Restaurant</p>
+            <h2>Una pausa cómoda en el camino</h2>
+            <p class="texto-suave">
+              El restaurant de Sintel Florida está pensado para quienes viajan,
+              trabajan en la zona o buscan un lugar práctico para comer bien.
+            </p>
+
+            <a href="#contacto" class="btn btn-sintel mt-3">Consultar por reservas</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lavadero" class="seccion">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <p class="subtitulo">Lavadero</p>
+            <h2>Reservá tu lavado en minutos</h2>
+            <p class="texto-suave">
+              La página se puede visitar libremente. Solo se solicita iniciar sesión
+              o registrarse cuando el cliente quiere reservar un turno.
+            </p>
+
+            <button class="btn btn-sintel mt-3 btn-abrir-reserva">
+              Reservar turno
+            </button>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="panel-lavadero">
+              <h3>Proceso de reserva</h3>
+
+              <div class="paso">
+                <span>1</span>
+                <p>El cliente presiona “Reservar turno”.</p>
+              </div>
+
+              <div class="paso">
+                <span>2</span>
+                <p>Ingresa con su usuario o crea una cuenta.</p>
+              </div>
+
+              <div class="paso">
+                <span>3</span>
+                <p>Completa servicio, fecha, hora, vehículo y teléfono.</p>
+              </div>
+
+              <div class="paso">
+                <span>4</span>
+                <p>La reserva queda registrada para Sintel Florida.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="promociones" class="seccion seccion-promos">
+      <div class="container">
+        <div class="encabezado-seccion text-center">
+          <p class="subtitulo">Promociones</p>
+          <h2>Contenido destacado</h2>
+          <p>Espacio preparado para comunicar ofertas, novedades y servicios destacados.</p>
+        </div>
+
+        <div class="row g-4 mt-4">
+          <div class="col-md-4">
+            <article class="promo-card">
+              <h3>Menú del día</h3>
+              <p>Promoción editable para destacar propuestas del restaurant.</p>
+              <a href="#contacto">Consultar</a>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="promo-card">
+              <h3>Lavado completo</h3>
+              <p>Promoción editable para impulsar reservas del lavadero.</p>
+              <button class="link-boton btn-abrir-reserva">Reservar</button>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="promo-card">
+              <h3>Gomería</h3>
+              <p>Espacio para comunicar servicios, combos o atención especial.</p>
+              <a href="#contacto">Consultar</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ubicacion" class="seccion">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <p class="subtitulo">Ubicación</p>
+            <h2>Ruta 5 y Ruta 56, Florida</h2>
+            <p class="texto-suave">
+              Una ubicación estratégica para quienes circulan por Ruta 5
+              o necesitan acceder a múltiples servicios en un solo lugar.
+            </p>
+
+            <a href="https://www.google.com/maps" target="_blank" class="btn btn-sintel">
+              Abrir Google Maps
+            </a>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="mapa-demo">
+              Mapa de ubicación
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion contacto">
+      <div class="container text-center">
+        <p class="subtitulo">Contacto</p>
+        <h2>Consultas y reservas</h2>
+        <p class="texto-suave">
+          Contactá con Sintel Florida por servicios, restaurant, lavadero o consultas generales.
+        </p>
+
+        <div class="d-flex flex-column flex-sm-row justify-content-center gap-3 mt-4">
+          <a href="#" class="btn btn-sintel">WhatsApp</a>
+          <a href="#" class="btn btn-outline-dark">Instagram</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer-sintel">
+    <div class="container text-center">
+      <p class="mb-0">Sintel Florida · Ruta 5 y Ruta 56 · Florida</p>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="modalAcceso" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content modal-sintel">
+        <div class="modal-header">
+          <h5 class="modal-title">Ingresar para reservar</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body">
+          <ul class="nav nav-tabs mb-3">
+            <li class="nav-item">
+              <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tabLogin" type="button">
+                Ingresar
+              </button>
+            </li>
+
+            <li class="nav-item">
+              <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tabRegistro" type="button">
+                Registrarme
+              </button>
+            </li>
+          </ul>
+
+          <div class="tab-content">
+            <div class="tab-pane fade show active" id="tabLogin">
+              <form id="formLogin">
+                <div class="mb-3">
+                  <label class="form-label">Usuario</label>
+                  <input type="text" class="form-control" id="loginUsuario">
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label">Contraseña</label>
+                  <input type="password" class="form-control" id="loginPassword">
+                </div>
+
+                <button type="submit" class="btn btn-sintel w-100">Ingresar</button>
+              </form>
+            </div>
+
+            <div class="tab-pane fade" id="tabRegistro">
+              <form id="formRegistro">
+                <div class="mb-3">
+                  <label class="form-label">Nombre</label>
+                  <input type="text" class="form-control" id="registroNombre">
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label">Usuario</label>
+                  <input type="text" class="form-control" id="registroUsuario">
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label">Contraseña</label>
+                  <input type="password" class="form-control" id="registroPassword">
+                </div>
+
+                <button type="submit" class="btn btn-sintel w-100">Crear cuenta</button>
+              </form>
+            </div>
+          </div>
+
+          <p id="mensajeAcceso" class="mensaje-formulario mt-3"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalReserva" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content modal-sintel">
+        <div class="modal-header">
+          <h5 class="modal-title">Reservar lavado</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body">
+          <form id="formReserva">
+            <div class="mb-3">
+              <label class="form-label">Servicio</label>
+              <select class="form-select" id="servicioReserva">
+                <option value="">Seleccionar servicio</option>
+                <option value="Lavado exterior">Lavado exterior</option>
+                <option value="Lavado completo">Lavado completo</option>
+                <option value="Lavado premium">Lavado premium</option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Fecha</label>
+              <input type="date" class="form-control" id="fechaReserva">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Hora</label>
+              <input type="time" class="form-control" id="horaReserva">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Vehículo</label>
+              <input type="text" class="form-control" id="vehiculoReserva" placeholder="Ej: Auto, camioneta, matrícula">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Teléfono</label>
+              <input type="tel" class="form-control" id="telefonoReserva" placeholder="Ej: 099 123 456">
+            </div>
+
+            <button type="submit" class="btn btn-sintel w-100">Confirmar reserva</button>
+          </form>
+
+          <p id="mensajeReserva" class="mensaje-formulario mt-3"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="toastReserva" class="toast" role="alert">
+      <div class="toast-header">
+        <strong class="me-auto">Sintel Florida</strong>
+        <button type="button" class="btn-close" data-bs-dismiss="toast"></button>
+      </div>
+
+      <div class="toast-body">
+        Reserva registrada correctamente.
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
